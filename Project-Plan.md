@@ -41,6 +41,31 @@ The goal of this project is to create a web application where users can type a r
    - Use Docker Compose to orchestrate the containers.
 
 ---
+## **4. Project Tree**
+```
+project-root/
+│
+├── nextjs-app/               # Next.js application
+│   ├── pages/                # Next.js pages
+│   ├── components/           # React components
+│   ├── styles/               # CSS/SCSS files
+│   ├── lib/                  # Utility functions
+│   ├── public/               # Static assets
+│   └── Dockerfile            # Dockerfile for Next.js app
+│
+├── nodejs-api/               # Node.js API
+│   ├── src/                  # Source code
+│   │   ├── routes/           # Express routes
+│   │   ├── controllers/      # API controllers
+│   │   ├── services/         # Business logic (e.g., AI integration)
+│   │   └── config/           # Configuration files
+│   ├── Dockerfile            # Dockerfile for Node.js API
+│   └── package.json          # Node.js dependencies
+│
+├── docker-compose.yml        # Docker Compose configuration
+├── README.md                 # Project documentation
+└── .gitignore                # Git ignore file
+```
 
 ## **4. Project Setup**
 
@@ -251,13 +276,13 @@ The goal of this project is to create a web application where users can type a r
 | **Task**                     | **Duration** |
 |-------------------------------|--------------|
 | Set up GitHub repository      | 1 hour       |
-| Set up Next.js app            | 4 hours      |
-| Set up Node.js API            | 4 hours      |
-| Integrate OpenAI API          | 3 hours      |
-| Set up MongoDB                | 2 hours      |
-| Dockerize apps                | 3 hours      |
-| Testing and debugging         | 5 hours      |
-| **Total**                     | **22 hours** |
+| Set up Next.js app            | 6 hours      |
+| Set up Node.js API            | 6 hours      |
+| Integrate OpenAI API          | 4 hours      |
+| Set up MongoDB                | 3 hours      |
+| Dockerize apps                | 4 hours      |
+| Testing and debugging         | 8 hours      |
+| **Total**                     | **32 hours** |
 
 ---
 
