@@ -1,4 +1,4 @@
-# **Project Plan: AI-Powered Mermaid Chart Generator**
+# **AI-Powered Mermaid Chart Generator**
 
 ## **1. Project Overview**
 The goal of this project is to create a web application where users can type a request in a chat interface, and the system will generate and render the corresponding Mermaid chart code. The application uses AI to interpret the user's request and generate the appropriate Mermaid code. The project is built with Next.js for the frontend, Node.js + Express for the backend, MongoDB for data persistence, and Docker for containerization.
