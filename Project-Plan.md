@@ -43,7 +43,7 @@ The goal of this project is to create a web application where users can type a r
 ---
 ## **4. Project Tree**
 ```
-project-root/
+ai-mermaid-chart-generator/
 │
 ├── nextjs-app/               # Next.js application
 │   ├── pages/                # Next.js pages
